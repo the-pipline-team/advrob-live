@@ -140,6 +140,7 @@ button.link { justify-self: start; background: none; border: 0; padding: var(--s
 .site-foot a:hover { text-decoration-thickness: 2px; }
 .team a { font-weight: 600; }
 .role { color: var(--ink-2); }
+.team .name { color: var(--ink); font-weight: 600; }
 .colophon { display: flex; align-items: center; gap: var(--s2); margin-top: var(--s6); padding-top: var(--s4); border-top: 1px solid var(--hair); }
 .colophon .mark { width: 16px; height: 16px; }
 
@@ -164,7 +165,7 @@ button.link { justify-self: start; background: none; border: 0; padding: var(--s
   .team, .papers { gap: 0; }
   /* touch target: 44 px tall, text at the bottom so it stays next to its role line */
   .team li, .papers li { gap: 0; }
-  .team a, .papers a { display: inline-flex; align-items: flex-end; min-height: 44px; }
+  .team a, .team .name, .papers a { display: inline-flex; align-items: flex-end; min-height: 44px; }
 }
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; animation: none !important; }
