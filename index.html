@@ -28,13 +28,16 @@
   
   
   
+  <!-- The team's PDFs, one source in docs/pdf (rebuilt with docs/pdf/build.py). -->
+  
+  
   <link rel="stylesheet" href="./style-31c6d579aab3c21e.css" integrity="sha384-/7MDTuzLEgtQaYsYzX1JaAkZ7O9BUXMspyP6nDinzdUt3lYDdDUfoOu5fNcPBixR"/>
   
   
 <script type="module">
 import init, * as bindings from './app-ed19346bc46668ec.js';
 
-const wasm = await init({ module_or_path: './app-54476a37b1fc28c6_bg.wasm' });
+const wasm = await init({ module_or_path: './app-f5759641675445b5_bg.wasm' });
 
 
 window.wasmBindings = bindings;
@@ -44,7 +47,7 @@ dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
 
 </script>
   
-<link rel="modulepreload" href="./app-ed19346bc46668ec.js" crossorigin="anonymous" integrity="sha384-WaY8+iN0zhinGZ+f89qCSAN6DgUSkz3wWSi//+yJx58GtIs8yjtfKBZ0S6ah4enh"><link rel="preload" href="./app-54476a37b1fc28c6_bg.wasm" crossorigin="anonymous" integrity="sha384-3pWV57JW1TrU4WSh7l29NY3q03i+9roqMyuFWgJzy7PMWRQz7ma6ImiiQ1nwzkrq" as="fetch" type="application/wasm"></head>
+<link rel="modulepreload" href="./app-ed19346bc46668ec.js" crossorigin="anonymous" integrity="sha384-WaY8+iN0zhinGZ+f89qCSAN6DgUSkz3wWSi//+yJx58GtIs8yjtfKBZ0S6ah4enh"><link rel="preload" href="./app-f5759641675445b5_bg.wasm" crossorigin="anonymous" integrity="sha384-OAcfW9KCJAbY4W2n/ScJk8vFoeSfmN74ZV4lwK80rHXRnJfZV0WZsdsvt3MX71j7" as="fetch" type="application/wasm"></head>
 <body>
   <div id="boot" class="boot">
     <p id="boot-msg">Loading the page…</p>
