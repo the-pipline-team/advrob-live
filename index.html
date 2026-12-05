@@ -5,14 +5,36 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
   <meta name="description" content="Watch an adversarial attack fool a digit classifier, live in your browser, and see an adversarially trained network resist it.">
-  <title>Adversarial examples, live</title>
-  <link rel="stylesheet" href="./style-001e98291511458e.css" integrity="sha384-iLLr1A11unBKgmsdJE15aY9o6Uxux2YuXQTPx/ZZ9MJEuUfxLh8cyLpfuNuoFKCs"/>
+  <title>Adversarial examples, live · advrob</title>
+  <meta name="theme-color" content="#F5F4EF" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#11161C" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <!-- Link previews. og:image must be absolute: it points at the deployed page
+       (the live-deploy.yml target); source and how to regenerate: og/og.html. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="advrob">
+  <meta property="og:title" content="Adversarial examples, live">
+  <meta property="og:description" content="Watch an adversarial attack fool a digit classifier, live in your browser, and see an adversarially trained network resist it.">
+  <meta property="og:url" content="https://the-pipline-team.github.io/advrob-live/">
+  <meta property="og:image" content="https://the-pipline-team.github.io/advrob-live/og.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="advrob: Adversarial examples, live. At budget 0.2, PGD drops a standard network to 0.0% on 1000 MNIST test digits; an adversarially trained one keeps 96.5%.">
+  <meta name="twitter:card" content="summary_large_image">
+  
+  
+  
+  
+  <link rel="stylesheet" href="./style-31c6d579aab3c21e.css" integrity="sha384-/7MDTuzLEgtQaYsYzX1JaAkZ7O9BUXMspyP6nDinzdUt3lYDdDUfoOu5fNcPBixR"/>
   
   
 <script type="module">
-import init, * as bindings from './app-4e59fc3e0707d4de.js';
+import init, * as bindings from './app-ed19346bc46668ec.js';
 
-const wasm = await init({ module_or_path: './app-915651d706f5c404_bg.wasm' });
+const wasm = await init({ module_or_path: './app-54476a37b1fc28c6_bg.wasm' });
 
 
 window.wasmBindings = bindings;
@@ -22,7 +44,7 @@ dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
 
 </script>
   
-<link rel="modulepreload" href="./app-4e59fc3e0707d4de.js" crossorigin="anonymous" integrity="sha384-KNA9JVuAJ9hhiHe1nHZrpqcAS09uf0AG4VXL0JyIbmGoN+MAcr+eu8T2pNxEIi+r"><link rel="preload" href="./app-915651d706f5c404_bg.wasm" crossorigin="anonymous" integrity="sha384-DahmSyppUZKWr5+NJ2jUUeTOgrDC3Pz/6jTCn5+UQxKsS4BlmDWNA1giI2ecAdXd" as="fetch" type="application/wasm"></head>
+<link rel="modulepreload" href="./app-ed19346bc46668ec.js" crossorigin="anonymous" integrity="sha384-WaY8+iN0zhinGZ+f89qCSAN6DgUSkz3wWSi//+yJx58GtIs8yjtfKBZ0S6ah4enh"><link rel="preload" href="./app-54476a37b1fc28c6_bg.wasm" crossorigin="anonymous" integrity="sha384-3pWV57JW1TrU4WSh7l29NY3q03i+9roqMyuFWgJzy7PMWRQz7ma6ImiiQ1nwzkrq" as="fetch" type="application/wasm"></head>
 <body>
   <div id="boot" class="boot">
     <p id="boot-msg">Loading the page…</p>

@@ -36,11 +36,18 @@ h1, h2, h3, p { margin: 0; }
 :focus-visible { outline: 2px solid var(--navy); outline-offset: 2px; }
 
 .skip { position: absolute; left: -9999px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+html { scroll-behavior: smooth; }
 .skip:focus { left: var(--s4); top: var(--s4); background: var(--card); padding: var(--s2) var(--s3); }
 
 .boot { padding: var(--s7) 0; color: var(--ink-2); }
 
 .page-head { display: grid; gap: var(--s3); padding-bottom: var(--s6); border-bottom: 1px solid var(--hair); margin-bottom: var(--s6); }
+/* the mark: a pixel 7 with its middle pixel attacked; same drawing as the favicon */
+.brand { display: flex; align-items: center; gap: var(--s2); margin-bottom: var(--s2); }
+.mark { display: block; flex: none; }
+.wordmark { font-weight: 600; font-size: 18px; letter-spacing: -0.01em; }
+.brand-sub { color: var(--ink-2); font-size: 14px; padding-left: var(--s2); border-left: 1px solid var(--hair); }
 h1 { font-size: 32px; line-height: 1.2; font-weight: 600; letter-spacing: -0.01em; }
 .lede { font-size: 18px; max-width: 62ch; }
 .meta { color: var(--ink-2); font-size: 14px; }
@@ -121,9 +128,24 @@ figcaption { font-size: 13px; color: var(--ink-2); }
 .row.true .digit { text-decoration: underline; text-underline-offset: 3px; }
 button.link { justify-self: start; background: none; border: 0; padding: var(--s2) 0; font: inherit; font-size: 14px; color: var(--navy); text-decoration: underline; cursor: pointer; display: none; min-height: 44px; }
 
-.notes { margin-top: var(--s7); padding-top: var(--s5); border-top: 1px solid var(--hair); display: grid; gap: var(--s2); font-size: 14px; color: var(--ink-2); max-width: 72ch; }
+/* footer: about, team, papers */
+.site-foot { margin-top: var(--s7); padding-top: var(--s5); border-top: 1px solid var(--hair); font-size: 14px; color: var(--ink-2); }
+.foot-grid { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: var(--s6); }
+.foot-grid section { display: grid; gap: var(--s2); align-content: start; }
+.foot-grid h2 { color: var(--ink); }
+.foot-grid .sub-h { margin-top: var(--s3); }
+.team, .papers { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s3); }
+.team li, .papers li { display: grid; gap: 2px; }
+.site-foot a { color: var(--navy); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.site-foot a:hover { text-decoration-thickness: 2px; }
+.team a { font-weight: 600; }
+.role { color: var(--ink-2); }
+.colophon { display: flex; align-items: center; gap: var(--s2); margin-top: var(--s6); padding-top: var(--s4); border-top: 1px solid var(--hair); }
+.colophon .mark { width: 16px; height: 16px; }
 
 @media (max-width: 1000px) {
+  .foot-grid { grid-template-columns: 1fr 1fr; }
+  .foot-grid .notes { grid-column: 1 / -1; max-width: 72ch; }
   .gallery { grid-template-columns: repeat(10, 56px); }
   .controls { grid-template-columns: 1fr; align-items: start; }
 }
@@ -138,7 +160,13 @@ button.link { justify-self: start; background: none; border: 0; padding: var(--s
   figure canvas { max-width: 96px; }
   .probs:not(.all) .row.extra { display: none; }
   button.link { display: inline-block; }
+  .foot-grid { grid-template-columns: 1fr; }
+  .team, .papers { gap: 0; }
+  /* touch target: 44 px tall, text at the bottom so it stays next to its role line */
+  .team li, .papers li { gap: 0; }
+  .team a, .papers a { display: inline-flex; align-items: flex-end; min-height: 44px; }
 }
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; animation: none !important; }
+  html { scroll-behavior: auto; }
 }
