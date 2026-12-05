@@ -10,9 +10,9 @@
   
   
 <script type="module">
-import init, * as bindings from './app-b6fedd9c435fcbcb.js';
+import init, * as bindings from './app-4e59fc3e0707d4de.js';
 
-const wasm = await init({ module_or_path: './app-8f9c7113d5a8b4fa_bg.wasm' });
+const wasm = await init({ module_or_path: './app-915651d706f5c404_bg.wasm' });
 
 
 window.wasmBindings = bindings;
@@ -22,7 +22,7 @@ dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
 
 </script>
   
-<link rel="modulepreload" href="./app-b6fedd9c435fcbcb.js" crossorigin="anonymous" integrity="sha384-DyVzwhbtDV3zJa9FowEKCgirYGUkYUQHUDhclt+TOsajdmjkJbDKGbWQ9ABN6pRE"><link rel="preload" href="./app-8f9c7113d5a8b4fa_bg.wasm" crossorigin="anonymous" integrity="sha384-cCk9/ipxEiX+lAdVH5uD3I9tGaklglV8PTu3h3n1at+fdMCXtQMePQYdez3h1hr1" as="fetch" type="application/wasm"></head>
+<link rel="modulepreload" href="./app-4e59fc3e0707d4de.js" crossorigin="anonymous" integrity="sha384-KNA9JVuAJ9hhiHe1nHZrpqcAS09uf0AG4VXL0JyIbmGoN+MAcr+eu8T2pNxEIi+r"><link rel="preload" href="./app-915651d706f5c404_bg.wasm" crossorigin="anonymous" integrity="sha384-DahmSyppUZKWr5+NJ2jUUeTOgrDC3Pz/6jTCn5+UQxKsS4BlmDWNA1giI2ecAdXd" as="fetch" type="application/wasm"></head>
 <body>
   <div id="boot" class="boot">
     <p id="boot-msg">Loading the page…</p>
